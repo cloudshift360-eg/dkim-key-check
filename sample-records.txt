@@ -1,0 +1,11 @@
+# Sample DKIM records for `dkimcheck.py file`. The keys are throwaway test keys
+# generated with openssl for this repo; no private key is here and they never
+# signed anything. One record per line, prefix with `record` or `signature`.
+
+record v=DKIM1; k=rsa; p=MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAyL9TlxYYYAWpX/reFnMOZ/iK4xFmItvyWqfj1TanB9PVXnYWKO0oCyeg3m9RecED6fp00RF8dN3qko3URLIe28FOEDhtIAjFpQ00tVhBKy/SKLL/jzh7nXTWECHE2fGbxyFtYqjx6ZjOmu+bFnQaxFxLul/J996oy/aV4vpjy/WM3D1LqELGMAzTB13QSmVrZNJm+NDoZUjEinuQTXDicVs6MKbvUCzibEpE4AFs4UigWRn8W9KVzM9dvV+v+ynqv2QPpdusPNn/AvSQOrhViRafNAXsGZv0g7bO9Mqv4OeN8taOLsT6uMkhwNCgTfgutaXQGLVpwXvfWXM2EtrZzQIDAQAB
+record v=DKIM1; k=rsa; p=MIGfMA0GCSqGSIb3DQEBAQUAA4GNADCBiQKBgQDBTf32ZIKBVqjZSEO/2FJKdha2mE6mc0JybL/z3BMpcGlMrYmZU9lg+Kx9aZu7ZaKYYTLbYNjJK7hBeEqMfZ9oHIpzPAvYta4ej3ybu/iT45PNxVunHv4ktYto5lOeR+dgU4+kY8aZj+EdGyz2qXEfE+vsJLZhcXPhyvL0OesW4wIDAQAB
+record v=DKIM1; k=ed25519; p=BSDFl1IPqlUSXSxu5JpXP8eIgqqeX/GFS4a2uM7J+6k=
+record v=DKIM1; k=rsa; t=y; h=sha1:sha256; p=MIGfMA0GCSqGSIb3DQEBAQUAA4GNADCBiQKBgQDBTf32ZIKBVqjZSEO/2FJKdha2mE6mc0JybL/z3BMpcGlMrYmZU9lg+Kx9aZu7ZaKYYTLbYNjJK7hBeEqMfZ9oHIpzPAvYta4ej3ybu/iT45PNxVunHv4ktYto5lOeR+dgU4+kY8aZj+EdGyz2qXEfE+vsJLZhcXPhyvL0OesW4wIDAQAB
+record v=DKIM1; k=rsa; p=
+signature v=1; a=rsa-sha256; c=relaxed/relaxed; d=example.com; s=selector1; t=1767225600; h=from:to:subject:date; bh=abc123; b=def456
+signature v=1; a=rsa-sha1; d=example.com; s=old-selector; h=from; bh=abc123; b=def456
